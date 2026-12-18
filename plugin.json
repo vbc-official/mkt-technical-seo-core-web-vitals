@@ -1,0 +1,17 @@
+{
+  "name": "mkt-technical-seo-core-web-vitals",
+  "displayName": "Kiểm toán Technical SEO, Index và tối ưu Core Web Vitals",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-technical-seo-core-web-vitals",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm toán Technical SEO, Index và tối ưu Core Web Vitals - Thực hiện kiểm toán kỹ thuật toàn diện cho website: khả năng thu thập dữ liệu (Crawlability) | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-technical-seo-core-web-vitals cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-technical-seo-core-web-vitals"
+  ]
+}
